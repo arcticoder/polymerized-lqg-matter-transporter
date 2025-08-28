@@ -12,7 +12,7 @@ All repositories are part of the [arcticoder](https://github.com/arcticoder) eco
 
 ## Overview
 
-This repository describes a research-stage polymerized LQG approach to matter transport. Descriptions below summarize model-based results and design concepts; they are not production-ready specifications. Where numerical values are given (e.g. enhancement factors or parameter choices) they arise from specific model configurations and assumptions described in the referenced methods and docs. Readers should consult the referenced validation artifacts for reproducibility and uncertainty quantification.
+This repository describes a research-stage polymerized LQG approach to matter transport. Descriptions below summarize model-based results and design concepts; they are not not production-ready / research-stage specifications. Where numerical values are given (e.g. enhancement factors or parameter choices) they arise from specific model configurations and assumptions described in the referenced methods and docs. Readers should consult the referenced validation artifacts for reproducibility and uncertainty quantification.
 
 ## LQG FTL Metric Engineering Integration 🚀
 
@@ -37,7 +37,7 @@ This repository documents research artifacts, models, and prototype software. Im
 - **Uncertainty & reproducibility**: Where we report metrics (e.g., energy factors, conservation errors) we aim to provide scripts and raw outputs in `docs/benchmarks/`. These should be used to reproduce and better quantify uncertainty.
 - **Safety & compliance**: Any experimental work that could have safety, legal, or export-control implications must follow institutional review and compliance procedures; the repository does not provide operational safety approvals.
 
-For contributors: when making claims about performance or feasibility, please include: the exact configuration used, the scripts to reproduce results, and a short uncertainty note (e.g., sensitivity to grid resolution or parameter ranges).
+For contributors: when making claims about performance or feasibility, please include: the approximate configuration used, the scripts to reproduce results, and a short uncertainty note (e.g., sensitivity to grid resolution or parameter ranges).
 
 ---
 
@@ -511,4 +511,4 @@ R_ab(τ) = ∫ f_a(t) f_b^*(t + τ) dt = 0  for a ≠ b
 
 ---
 
-*This enhanced multi-field superposition framework provides unprecedented capability for coordinated multi-field warp operations while maintaining physical consistency and operational efficiency across all field types and configurations.*
+*This enhanced multi-field superposition framework provides noted in these example runs capability for coordinated multi-field warp operations while maintaining physical consistency and operational efficiency across all field types and configurations.*
